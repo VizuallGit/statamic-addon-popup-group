@@ -21,11 +21,16 @@ class PopupGroupFieldtype extends Group
                     'type' => 'text',
                     'width' => 50,
                 ],
-                'color_from_field' => [
-                    'display' => 'Color from first field',
-                    'instructions' => 'Use the first field\'s value as the button background color.',
-                    'type' => 'toggle',
-                    'default' => false,
+                'button_style' => [
+                    'display' => 'Button color',
+                    'instructions' => 'Choose how the button background color is determined.',
+                    'type' => 'select',
+                    'options' => [
+                        'highlight'   => 'Highlighted',
+                        'default'     => 'Default',
+                        'color_field' => 'From color field',
+                    ],
+                    'default' => 'highlight',
                     'width' => 50,
                 ],
             ],
