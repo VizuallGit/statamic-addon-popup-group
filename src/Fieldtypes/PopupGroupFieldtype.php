@@ -33,6 +33,18 @@ class PopupGroupFieldtype extends Group
                     'default' => 'highlight',
                     'width' => 50,
                 ],
+                'popup_width' => [
+                    'display' => 'Popup bredde',
+                    'instructions' => 'Max bredde på popup vinduet.',
+                    'type' => 'select',
+                    'options' => [
+                        'sm' => 'Smal (420px)',
+                        'md' => 'Normal (560px)',
+                        'lg' => 'Bred (760px)',
+                    ],
+                    'default' => 'md',
+                    'width' => 50,
+                ],
             ],
         ]);
 

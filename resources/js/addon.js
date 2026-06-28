@@ -73,11 +73,15 @@
                         ? `${this.metaPathPrefix}.${this.handle}`
                         : this.handle;
                 },
+
+                popupMaxWidth() {
+                    return { sm: 420, md: 560, lg: 760 }[this.config.popup_width] || 560;
+                },
             },
 
             template: `
                 <div style="width:100%">
-                    <vizuall-popup :title="config.display" :max-width="500">
+                    <vizuall-popup :title="config.display" :max-width="popupMaxWidth">
                         <template #trigger="{ toggle, isOpen }">
                             <button type="button"
                                 :class="['popup-group-trigger', 'popup-group-trigger--' + buttonVariant, { 'popup-group-trigger--open': isOpen }]"
